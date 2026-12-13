@@ -32,7 +32,7 @@ describe('config', () => {
 
     const { css } = await uno.generate(['font-sans'])
 
-    expect(css).toMatchSnapshot()
+    expect(css.replace(/-[\da-f]{8}\.woff2/g, '-[hash].woff2')).toMatchSnapshot()
   })
 
   it('should generate correct css with icons options', async () => {
