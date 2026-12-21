@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2026",
+    "lib": ["ES2026"],
+    "types": []
+  }
+}
