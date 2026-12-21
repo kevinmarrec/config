@@ -4,7 +4,7 @@
     "jsx": "preserve",
     "lib": ["ESNext"],
     "moduleDetection": "force",
-    "module": "Preserve",
+    "module": "preserve",
     "moduleResolution": "Bundler",
     "resolveJsonModule": true,
     "allowImportingTsExtensions": true,
