@@ -20,7 +20,7 @@ export function useConfig(config: Config = {}): UserConfig<Theme> {
     presetIcons(icons),
     presetWebFonts({
       processors: createLocalFontProcessor(),
-      fonts,
+      ...(fonts && { fonts }),
     }),
   ]
 

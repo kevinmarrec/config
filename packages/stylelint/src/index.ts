@@ -14,7 +14,7 @@ export function useConfig(userConfig: Config = {}): Config {
       'length-zero-no-unit': true,
       ...userConfig.rules,
     },
-    ignoreFiles: userConfig.ignoreFiles,
+    ...(userConfig.ignoreFiles && { ignoreFiles: userConfig.ignoreFiles }),
   }
 }
 

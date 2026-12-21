@@ -2,11 +2,15 @@ import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   test: {
-    projects: ['eslint', 'stylelint', 'unocss'].map((name, idx) => ({
+    projects: ([
+      ['eslint', 'blue'],
+      ['stylelint', 'white'],
+      ['unocss', 'red'],
+    ] as const).map(([name, color]) => ({
       test: {
         name: {
           label: name,
-          color: (['blue', 'white', 'red'] as const)[idx],
+          color,
         },
         include: [`packages/${name}/test/**/*.test.ts`],
       },
