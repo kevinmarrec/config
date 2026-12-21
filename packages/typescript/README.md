@@ -17,3 +17,14 @@ Have a direct look at the [source (tsconfig.json)](https://github.com/kevinmarre
   "extends": "@kevinmarrec/tsconfig"
 }
 ```
+
+### Cloudflare Workers
+
+> Requires [TypeScript](https://www.typescriptlang.org) v7 _or later_ (or `bun check`), for `es2026`.
+
+```json
+{
+  "extends": "@kevinmarrec/tsconfig/cloudflare-worker",
+  "include": ["src", ".cloudflare/types"]
+}
+```
