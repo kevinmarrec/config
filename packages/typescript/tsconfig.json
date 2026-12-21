@@ -1,11 +1,11 @@
 {
   "compilerOptions": {
-    "target": "ESNext",
+    "target": "esnext",
     "jsx": "preserve",
-    "lib": ["ESNext"],
+    "lib": ["esnext"],
     "moduleDetection": "force",
     "module": "preserve",
-    "moduleResolution": "Bundler",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "allowImportingTsExtensions": true,
     "allowJs": true,

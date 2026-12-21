@@ -20,7 +20,7 @@ Have a direct look at the [source (tsconfig.json)](https://github.com/kevinmarre
 
 ### Cloudflare Workers
 
-> Requires [TypeScript](https://www.typescriptlang.org) v7 _or later_ (or `bun check`), for `ES2026`.
+> Requires [TypeScript](https://www.typescriptlang.org) v7 _or later_ (or `bun check`), for `es2026`.
 
 ```json
 {
