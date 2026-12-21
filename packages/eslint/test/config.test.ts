@@ -38,10 +38,10 @@ describe('config', async () => {
     }
     `
 
-    const [{ errorCount, output }] = await eslint.lintText(code, { filePath: 'typescript.ts' })
+    const [result] = await eslint.lintText(code, { filePath: 'typescript.ts' })
 
-    expect(errorCount).toBe(0)
-    expect(output).toMatchInlineSnapshot(`
+    expect(result?.errorCount).toBe(0)
+    expect(result?.output).toMatchInlineSnapshot(`
       "export function foo() {
         if (condition) return false
         return true
@@ -74,9 +74,9 @@ describe('config', async () => {
     import index from '.'
     `
 
-    const [{ output }] = await eslint.lintText(code, { filePath: 'typescript.ts' })
+    const [result] = await eslint.lintText(code, { filePath: 'typescript.ts' })
 
-    await expect(output).toMatchInlineSnapshot(`
+    await expect(result?.output).toMatchInlineSnapshot(`
       "import assert from 'node:assert'
       import path from 'node:path'
 
@@ -106,11 +106,11 @@ describe('config', async () => {
       </script>
     `
 
-    const [{ errorCount, messages }] = await eslint.lintText(code, { filePath: 'vue.vue' })
+    const [result] = await eslint.lintText(code, { filePath: 'vue.vue' })
 
-    expect(errorCount).toBe(1)
-    expect(messages.length).toBe(1)
-    expect(messages[0].message).toMatchInlineSnapshot(`"'foo' of property found, but never used."`)
+    expect(result?.errorCount).toBe(1)
+    expect(result?.messages.length).toBe(1)
+    expect(result?.messages[0]?.message).toMatchInlineSnapshot(`"'foo' of property found, but never used."`)
   })
 
   it('should not require inputs with labels to validate for both nesting and id checks (vue-a11y/label-has-for)', async () => {
@@ -134,9 +134,9 @@ describe('config', async () => {
     </template>
     `
 
-    const [{ errorCount }] = await eslint.lintText(code, { filePath: 'vue.vue' })
+    const [result] = await eslint.lintText(code, { filePath: 'vue.vue' })
 
-    expect(errorCount).toBe(0)
+    expect(result?.errorCount).toBe(0)
   })
 
   it('should ignore files, given "ignores" option', async () => {
@@ -147,10 +147,10 @@ describe('config', async () => {
       }),
     })
 
-    const [{ warningCount, messages }] = await eslint.lintText('', { filePath: 'file.foo' })
+    const [result] = await eslint.lintText('', { filePath: 'file.foo' })
 
-    expect(warningCount).toBe(1)
-    expect(messages).toMatchInlineSnapshot(`
+    expect(result?.warningCount).toBe(1)
+    expect(result?.messages).toMatchInlineSnapshot(`
       [
         {
           "fatal": false,
@@ -169,9 +169,9 @@ describe('config', async () => {
     })
 
     for (const filePath of ['.agents/rules/foo.md', '.claude/rules/foo.md', '.codex/skills/foo.md']) {
-      const [{ warningCount }] = await eslint.lintText('# Foo\n', { filePath })
+      const [result] = await eslint.lintText('# Foo\n', { filePath })
 
-      expect(warningCount).toBe(0)
+      expect(result?.warningCount).toBe(0)
     }
   })
 

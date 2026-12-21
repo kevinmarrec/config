@@ -35,7 +35,7 @@ describe('config', () => {
   })
 
   it('should ignore files, given "ignores" option', async () => {
-    const { results: [{ ignored }] } = await stylelint.lint({
+    const { results: [result] } = await stylelint.lint({
       config: useConfig({
         ignoreFiles: ['**/*.foo'],
       }),
@@ -43,6 +43,6 @@ describe('config', () => {
       code: '',
     })
 
-    expect(ignored).toBe(true)
+    expect(result?.ignored).toBe(true)
   })
 })
