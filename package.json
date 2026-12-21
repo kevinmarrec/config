@@ -16,7 +16,7 @@
   ],
   "scripts": {
     "check": "bun run lint && bun run check:unused && bun run check:types",
-    "check:types": "tsc --noEmit",
+    "check:types": "tsc",
     "check:unused": "knip -n",
     "lint": "bun run lint:eslint && bun run lint:stylelint",
     "lint:eslint": "eslint . --cache",
