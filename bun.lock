@@ -48,7 +48,7 @@
         "stylelint-config-recess-order": "^7.10.2",
         "stylelint-config-recommended-scss": "^18.0.0",
         "stylelint-order": "^9.0.0",
-        "stylelint-plugin-use-baseline": "^1.5.0",
+        "stylelint-plugin-use-baseline": "^1.6.0",
       },
       "peerDependencies": {
         "stylelint": ">=17.0.0",
@@ -1099,7 +1099,7 @@
 
     "stylelint-order": ["stylelint-order@9.0.0", "", { "dependencies": { "postcss": "^8.5.33", "postcss-sorting": "^11.0.0" }, "peerDependencies": { "stylelint": "^16.18.0 || ^17.0.0 || ^18.0.0" } }, "sha512-zcDFbwWU6yDpjkhsiZiv3T27nLYqleYZJS/pSe0pdwp3lHLeR8eXFjRUHyr0D/iEVkZ4yFSGoAS3nesPeggzTg=="],
 
-    "stylelint-plugin-use-baseline": ["stylelint-plugin-use-baseline@1.5.0", "", { "dependencies": { "css-tree": "^3.1.0", "is-plain-object": "^5.0.0", "postcss": "^8.5.5", "postcss-value-parser": "^4.2.0" }, "peerDependencies": { "stylelint": "^16.0.2 || ^17.0.0 || ^18.0.0" } }, "sha512-MhSXAUrAuuaPYX0Vw0P8vyoFimje4inGiryzrU1IIP0a9rp1y72eKwDDlDUMePAZwtamS3KXPZ43THTnJQYy7w=="],
+    "stylelint-plugin-use-baseline": ["stylelint-plugin-use-baseline@1.6.0", "", { "dependencies": { "css-tree": "^3.1.0", "is-plain-object": "^5.0.0", "postcss": "^8.5.5", "postcss-value-parser": "^4.2.0" }, "peerDependencies": { "stylelint": "^16.0.2 || ^17.0.0 || ^18.0.0" } }, "sha512-l7hhabDEil9NirphvdSpktExGYgiZn+8z6iT/YYz5p8nEImPUo0sNo5itS6NGgqopay5ZGhTSXSd1uom9/HZbg=="],
 
     "stylelint-scss": ["stylelint-scss@7.5.0", "", { "dependencies": { "@csstools/css-calc": "^3.4.3", "@csstools/css-parser-algorithms": "^4.0.0", "@csstools/css-syntax-patches-for-csstree": "^1.1.15", "@csstools/css-tokenizer": "^4.0.0", "css-tree": "^3.2.1", "is-plain-object": "^5.1.0", "known-css-properties": "^0.37.0", "postcss-media-query-parser": "^0.2.3", "postcss-resolve-nested-selector": "^0.1.7", "postcss-selector-parser": "^7.1.6", "postcss-value-parser": "^4.2.0" }, "peerDependencies": { "stylelint": "^16.8.2 || ^17.0.0 || ^18.0.0" } }, "sha512-oRbhTDu8ocyWbgRfp7nWCvIX1DP50qnD9zPrtOxkIasJSiGZaMWKP0gcdl0HzNU1PRe5ZTfpHtvBIurtDjvilw=="],
 

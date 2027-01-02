@@ -34,6 +34,6 @@
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-recommended-scss": "^18.0.0",
     "stylelint-order": "^9.0.0",
-    "stylelint-plugin-use-baseline": "^1.5.0"
+    "stylelint-plugin-use-baseline": "^1.6.0"
   }
 }
